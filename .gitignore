@@ -1,2 +1,5 @@
-/01_data_clean.py
-/utils
+__pycache__
+*.pyc
+__pycache__/
+*.pyc
+
